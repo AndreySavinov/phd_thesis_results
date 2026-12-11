@@ -1,6 +1,6 @@
 # Adaptive Stochastic Collocation Finite Element Methods
 
-This repository contains the MATLAB implementations used to produce the numerical results presented in Chapters 5, 6, and 7 of my PhD thesis. I will add a link to the thesis when it will be published.
+This repository contains the MATLAB implementations used to produce the numerical results presented in Chapters 5, 6, and 7 of my PhD thesis. I will add a link to the thesis when it will be published. This is a development of the following project: [Adaptive ML-SCFEM](https://github.com/albespalov/Adaptive_ML-SCFEM)
 
 The code is organised into two archives, corresponding to the numerical methods and experiments considered in the thesis.
 
